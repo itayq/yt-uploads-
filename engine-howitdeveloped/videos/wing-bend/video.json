@@ -1,0 +1,13 @@
+{"title":"Your plane's wing bends UP in flight. Why doesn't it snap?! ✈️ #airplane #engineering #howitworks",
+ "speed":1.12,
+ "lines":[
+ {"who":"narrator","text":"This wing is bending UP! Why doesn't it snap?","pause":0.25},
+ {"who":"narrator","text":"In flight, the air pushes the wings up. And the wings carry the whole plane.","pause":0.2},
+ {"who":"narrator","text":"A super stiff wing sounds safer. But it needs more material, so it gets heavier.","pause":0.2},
+ {"who":"narrator","text":"So engineers let it bend, like a fishing rod.","pause":0.12},
+ {"who":"narrator","text":"Hit a bump? The wing flexes and softens it.","pause":0.25},
+ {"who":"narrator","say":"Then they try to break it! In a test, the Boeing seven eighty-seven's wings went up about 25 feet.","text":"Then they try to break it! In a test, the Boeing 787's wings went up about 25 feet.","pause":0.2},
+ {"who":"narrator","text":"That's one and a half times the worst load it should ever meet. And it held.","pause":0.35},
+ {"who":"sam","text":"Great. I'm still not looking.","pause":0.25},
+ {"who":"narrator","text":"Would you watch the wing, or close the window?","pause":0.9}],
+ "sfx":[["creak",0,0.1],["pop",0,1.2],["pop",1,0.5],["thud",2,2.2],["pop",3,1.0],["whoosh",4,0.0],["creak",5,1.8],["pop",5,0.1],["ding",6,3.0],["whoosh",7,0.2],["pop",8,0.3],["pop",8,1.2]]}
