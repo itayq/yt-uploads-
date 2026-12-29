@@ -1,7 +1,7 @@
 #!/bin/bash
 # ./build.sh videos/<name> <workDir>  ->  <workDir>/final.mp4 (1080x1920, 30 fps, H.264 + AAC). Needs KOKORO_DIR and PY (python with kokoro-onnx, numpy, soundfile).
 set -euo pipefail; cd "$(dirname "$0")"; V=$1; W=$2; PY=${PY:-python3}; mkdir -p "$W"
-$PY voice.py "$V" "$W"; $PY audio.py "$V" "$W" & A=$!
+$PY voice.py "$V" "$W"; $PY check.py "$V" "$W"; $PY audio.py "$V" "$W" & A=$!
 F=$($PY -c "import json,sys,math;print(math.ceil(json.load(open(sys.argv[1]))['dur']*30))" "$W/tl.json"); P=$(nproc); pids=()
 for i in $(seq 0 $((P-1))); do node render.js "$V" "$W/tl.json" part "$W/p$i.mp4" $((F*i/P)) $((F*(i+1)/P)) & pids+=($!); done
 for p in $A "${pids[@]}"; do wait $p; done

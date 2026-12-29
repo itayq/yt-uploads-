@@ -9,6 +9,11 @@ Makes 1080x1920, 30 fps cartoon Shorts in one look: Sam, thick dark outlines, wh
    `python voice.py videos/<name> /tmp/w && node render.js videos/<name> /tmp/w/tl.json stills /tmp/w/st 1 5 9`
 4. `KOKORO_DIR=<model folder> PY=python3 ./build.sh videos/<name> /tmp/w` writes `/tmp/w/final.mp4`.
 
+## Script rules, checked by `check.py` in every build
+- 28 to 32 seconds, 65 to 80 words. The first three videos had 88 to 105 words at speed 1.12, so aim for 75 to 80 words at speed 0.9, with 0.5 to 0.8 s pauses where the picture explains something.
+- The first sentence ends within about 2 seconds, over the surprising picture. No intro.
+- Every line moves the explanation on, and the payoff comes near the end. The last line is a question.
+
 ## Files
 - `lib.js`: the look. Colours, Sam, planes, cabin window, hangar, hook card, pill, meter, arrows, captions.
 - `voice.py`: Kokoro voices and word timing (`say` = spoken form when it differs from the caption).
