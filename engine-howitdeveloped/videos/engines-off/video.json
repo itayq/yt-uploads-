@@ -1,0 +1,11 @@
+{"title":"Both engines stop. Why doesn't the plane fall?! ✈️ #airplane #physics #howitworks","speed":1.12,
+ "lines":[
+ {"who":"narrator","text":"Both engines just stopped! Why doesn't this plane fall?","pause":0.25},
+ {"who":"narrator","text":"Engines push a plane forward. But the wings hold it up.","pause":0.2},
+ {"who":"narrator","text":"So the pilot lets the plane slope down a little. Now gravity keeps it moving.","pause":0.2},
+ {"who":"narrator","text":"Air still flows over the wings. The plane becomes a giant glider!","pause":0.25},
+ {"who":"narrator","say":"Is this real? In two thousand one, an Airbus A three thirty ran out of fuel over the Atlantic.","text":"Is this real? In 2001, an Airbus A330 ran out of fuel over the Atlantic.","pause":0.2},
+ {"who":"narrator","text":"It glided for about 19 minutes, and landed on an island. Everyone survived!","pause":0.35},
+ {"who":"sam","text":"19 minutes? I was holding my breath!","pause":0.3},
+ {"who":"narrator","text":"Would you stay calm, or scream?","pause":0.9}],
+ "sfx":[["thud",0,0.2],["pop",1,0.3],["pop",1,2.0],["whoosh",2,0.9],["pop",2,2.9],["whoosh",3,0.1],["pop",3,2.0],["pop",4,1.0],["thud",4,3.6],["pop",5,1.0],["ding",5,3.4],["pop",7,0.2],["pop",7,1.1]]}

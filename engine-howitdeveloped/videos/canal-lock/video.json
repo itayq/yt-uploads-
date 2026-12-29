@@ -1,0 +1,11 @@
+{"title":"This ship climbs a HILL. How is that possible?! 🚢 #ship #engineering #howitworks","speed":1.12,
+ "lines":[
+ {"who":"narrator","text":"This ship is climbing a hill! How is that possible?","pause":0.25},
+ {"who":"narrator","text":"The Panama Canal goes over land. Its lake sits about 85 feet above the sea.","pause":0.2},
+ {"who":"narrator","text":"So the ship enters a giant water box, called a lock. The gate closes behind it.","pause":0.2},
+ {"who":"narrator","text":"Then water pours in from the lake above. The water rises, and lifts the whole ship!","pause":0.2},
+ {"who":"narrator","text":"No pumps push the water. Gravity does all the work.","pause":0.2},
+ {"who":"narrator","text":"Three steps up, across the lake, then three steps down to the other ocean.","pause":0.3},
+ {"who":"sam","text":"So it's an elevator. For boats.","pause":0.3},
+ {"who":"narrator","text":"Would you ride it up, or sail the long way around?","pause":0.9}],
+ "sfx":[["whoosh",0,0.1],["pop",1,2.6],["pop",2,1.9],["thud",2,3.5],["whoosh",3,0.4],["pop",3,2.4],["thud",4,0.6],["pop",4,1.8],["pop",5,0.2],["ding",5,3.8],["ding",6,0.6],["pop",7,0.2],["pop",7,1.7]]}

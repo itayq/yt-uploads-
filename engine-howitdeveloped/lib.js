@@ -89,6 +89,16 @@ function planeWindow(x,y,s,t,o={}){at(x,y,s,0,()=>{rr(-261,-360,522,720,205,'#ff
   if(o.shade){const h=594*o.shade;c.fillStyle='#eef1f8';c.fillRect(-200,-300,400,h);line([[-200,-300+h],[200,-300+h]],10,C.ink);rr(-50,-300+h-40,100,20,10,C.wing,6)}
   c.restore();c.beginPath();c.roundRect(-198,-297,396,594,152);shape(null,9)})}
 
+// Cruise ship, (x,y) = middle of the water line. rot in radians
+function ship(x,y,s=1,rot=0){at(x,y,s,rot,()=>{
+  rr(28,-240,52,56,8,'#ff5a45',8);
+  [[188,-193],[262,-158],[312,-123],[350,-88]].forEach(([w,Y],r)=>{rr(-w/2-10+(r===0?5:0),Y,w,34,8,'#fff',7);const n=5+r*2;for(let i=0;i<n;i++)circ(-w/2+14+i*(w-44)/(n-1||1),Y+17,7,C.pane,4)});
+  poly([[-239,-54],[239,-54],[200,42],[-208,42]],C.navy,9);poly([[-216,20],[208,20],[200,42],[-208,42]],'#ff5a45',0);poly([[-239,-54],[239,-54],[200,42],[-208,42]],null,9)})}
+// Water block from x0 to x1, surface y, down to y1
+function water(x0,x1,y,y1,t,col='#2a85de'){c.fillStyle=col;c.beginPath();c.moveTo(x0,y1);for(let x=x0;x<x1;x+=12)c.lineTo(x,y+Math.sin(x/60+t*2)*6);c.lineTo(x1,y+Math.sin(x1/60+t*2)*6);c.lineTo(x1,y1);c.fill()}
+function cross(x,y,r,k=1){if(k<=0)return;for(const d of[-1,1]){line([[x-r*k*d,y-r*k],[x+r*k*d,y+r*k]],34,C.ink);line([[x-r*k*d,y-r*k],[x+r*k*d,y+r*k]],20,C.red)}}
+function tag(s,x,y,col=C.white,size=50,k=1,ink=C.ink){font(size);const w=c.measureText(s).width+56;at(x,y,pop(k),0,()=>{rr(-w/2,-size*.8,w,size*1.6,20,col,9);font(size);c.fillStyle=ink;c.fillText(s,0,4)})}
+
 // Word captions: up to 3 words, active word yellow, at y 1440
 function captions(t,tl){const L=tl.lines.find(l=>t>=l.t0-.02&&t<l.t1+.12);if(!L)return;
   let i=L.words.findIndex(w=>t<w.b);if(i<0)i=L.words.length-1;const g=L.groups.find(g=>i>=g[0]&&i<=g[1]);
