@@ -1,0 +1,10 @@
+{"title":"The train driver fell ASLEEP. Who stops the train?! 🚆 #train #engineering #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"The train driver fell asleep! Who stops the train now?","pause":0.5},
+ {"who":"narrator","text":"Many trains keep testing the driver. If nothing is touched for a while, a light turns on.","pause":0.6},
+ {"who":"narrator","say":"On many German trains, the driver holds down a pedal, and must lift it every thirty seconds.","text":"On many German trains, the driver holds down a pedal, and must lift it every 30 seconds.","pause":0.6},
+ {"who":"narrator","text":"No answer? Then comes a loud alarm. Wake up!","pause":0.6},
+ {"who":"narrator","text":"Still nothing? The train cuts its own power, and hits the brakes!","pause":0.7},
+ {"who":"sam","text":"My alarm clock needs brakes.","pause":0.4},
+ {"who":"narrator","text":"Would you ride a train with no driver?","pause":1.1}],
+ "sfx":[["whoosh",0,0.0],["thud",0,1.5],["pop",1,0.4],["ding",1,4.4],["pop",2,0.6],["thud",2,2.4],["pop",2,4.4],["ding",3,1.4],["ding",3,1.9],["ding",3,2.4],["pop",4,1.6],["creak",4,2.9],["thud",4,3.8],["pop",6,0.2],["pop",6,1.5]]}

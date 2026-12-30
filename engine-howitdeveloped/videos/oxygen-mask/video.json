@@ -1,0 +1,10 @@
+{"title":"Your plane's oxygen mask runs out in minutes. Then what?! 😱 #airplane #science #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"This mask runs out in minutes! Then what?","pause":0.4},
+ {"who":"narrator","text":"If a plane loses cabin air, yellow masks drop down. Pull one, and a can above you wakes up.","pause":0.5},
+ {"who":"narrator","text":"Inside, chemicals react and make oxygen. The can gets hotter than boiling water!","pause":0.5},
+ {"who":"narrator","say":"But it lasts only about twelve to twenty minutes. Is that enough?","text":"But it lasts only about 12 to 20 minutes. Is that enough?","pause":0.5},
+ {"who":"narrator","say":"Yes! The pilots dive to about ten thousand feet. Down there, you can breathe normally.","text":"Yes! The pilots dive to about 10,000 feet. Down there, you can breathe normally.","pause":0.5},
+ {"who":"sam","text":"Note to self. Less screaming.","pause":0.4},
+ {"who":"narrator","text":"Would you remember to put yours on first?","pause":1.0}],
+ "sfx":[["whoosh",0,0.0],["thud",0,1.6],["whoosh",1,2.0],["pop",1,2.6],["pop",1,4.4],["pop",2,0.4],["thud",2,3.0],["pop",3,0.4],["whoosh",4,0.7],["ding",4,3.8],["pop",6,0.2],["pop",6,1.5]]}
