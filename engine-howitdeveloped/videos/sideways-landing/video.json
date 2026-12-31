@@ -1,0 +1,10 @@
+{"title":"This plane is landing SIDEWAYS. On purpose?! ✈️ #airplane #aviation #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"This plane is landing sideways! Is it going to crash?","pause":0.5},
+ {"who":"narrator","text":"No. A strong wind pushes it off the runway, so the pilot turns the nose into the wind.","pause":0.7},
+ {"who":"narrator","text":"Now the plane points sideways, but it still flies straight down the runway line.","pause":0.7},
+ {"who":"narrator","text":"Right at touchdown, the pilot swings it straight with the rudder.","pause":0.7},
+ {"who":"narrator","say":"The giant B fifty-two bomber doesn't have to. Its wheels turn instead, up to twenty degrees!","text":"The giant B-52 bomber doesn't have to. Its wheels turn instead, up to 20 degrees!","pause":0.7},
+ {"who":"sam","text":"I park like that too.","pause":0.5},
+ {"who":"narrator","text":"Would you keep your eyes open?","pause":1.2}],
+ "sfx":[["whoosh",0,0.0],["thud",0,1.6],["whoosh",1,0.8],["whoosh",1,1.8],["pop",1,3.2],["pop",2,0.4],["ding",2,2.6],["thud",3,1.2],["creak",3,1.3],["pop",4,0.4],["creak",4,2.8],["ding",4,4.2],["thud",5,0.3],["pop",6,0.2],["pop",6,1.3]]}

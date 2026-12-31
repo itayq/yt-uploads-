@@ -89,6 +89,15 @@ function planeWindow(x,y,s,t,o={}){at(x,y,s,0,()=>{rr(-261,-360,522,720,205,'#ff
   if(o.shade){const h=594*o.shade;c.fillStyle='#eef1f8';c.fillRect(-200,-300,400,h);line([[-200,-300+h],[200,-300+h]],10,C.ink);rr(-50,-300+h-40,100,20,10,C.wing,6)}
   c.restore();c.beginPath();c.roundRect(-198,-297,396,594,152);shape(null,9)})}
 
+// Plane seen from above, nose up. o: col body, eng engines per side, span, tank 0..1 = fuel shown in the wings
+function planeTop(x,y,s=1,r=0,o={}){const B=o.col||'#fff',W=o.wing||C.wing,sp=o.span||400;at(x,y,s,r,()=>{
+  for(const d of[-1,1]){const n=o.eng||1;for(let i=0;i<n;i++){const k=n===1?.36:.32+.36*i;rr(d*(40+sp*k)-24-(n>1?16:0),-118+k*150,n>1?80:48,92,20,o.engCol||C.blue,8)}
+    const w=[[d*40,-90],[d*(40+sp),108],[d*(40+sp),156],[d*40,70]];poly(w,W,9);
+    if(o.tank!=null){const T=[[d*62,-50],[d*(20+sp),112],[d*(20+sp),138],[d*62,46]];poly(T,'#fff',0);c.save();c.beginPath();T.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.closePath();c.clip();c.fillStyle=C.yellow;c.fillRect(d>0?0:-600,-60+(1-o.tank)*200,600,400);c.restore();poly(T,null,6)}
+    poly([[d*26,262],[d*160,330],[d*160,362],[d*26,334]],W,8)}
+  c.beginPath();c.moveTo(0,-330);c.bezierCurveTo(46,-310,52,-250,52,-190);c.lineTo(52,190);c.bezierCurveTo(50,280,20,350,0,366);c.bezierCurveTo(-20,350,-50,280,-52,190);c.lineTo(-52,-190);c.bezierCurveTo(-52,-250,-46,-310,0,-330);c.closePath();shape(B,10);
+  poly([[-32,-262],[-20,-290],[20,-290],[32,-262],[24,-244],[-24,-244]],C.pane,7);rr(-9,215,18,140,9,o.fin||C.blue,7)})}
+
 // Cruise ship, (x,y) = middle of the water line. rot in radians
 function ship(x,y,s=1,rot=0){at(x,y,s,rot,()=>{
   rr(28,-240,52,56,8,'#ff5a45',8);

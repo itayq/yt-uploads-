@@ -1,0 +1,10 @@
+{"title":"The pilot is throwing away FUEL in mid-air. Why?! ⛽ #airplane #aviation #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"This pilot is throwing away fuel! Is that crazy?","pause":0.5},
+ {"who":"narrator","text":"A big jet takes off very heavy. Then someone gets sick, and it must land right away.","pause":0.6},
+ {"who":"narrator","text":"But with full tanks, it's too heavy for a normal landing.","pause":0.7},
+ {"who":"narrator","text":"So pumps push fuel out of the wings, often tons every minute!","pause":0.7},
+ {"who":"narrator","text":"Does it rain on your head? High up, most of it turns to vapor before reaching the ground.","pause":0.7},
+ {"who":"sam","text":"Most expensive rain ever.","pause":0.5},
+ {"who":"narrator","text":"Would you dump it, or circle for hours?","pause":1.2}],
+ "sfx":[["whoosh",0,0.0],["whoosh",0,0.7],["whoosh",1,0.3],["pop",1,2.8],["ding",1,4.0],["creak",2,0.5],["thud",2,1.8],["pop",3,0.4],["whoosh",3,1.2],["whoosh",3,2.2],["pop",4,0.6],["whoosh",4,2.4],["ding",4,4.4],["pop",6,0.2],["pop",6,1.6]]}

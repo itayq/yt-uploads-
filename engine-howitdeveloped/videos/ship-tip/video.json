@@ -1,0 +1,10 @@
+{"title":"This ship is 20 floors tall. Why doesn't it TIP OVER?! 🚢 #ship #engineering #howitworks","speed":0.86,
+ "lines":[
+ {"who":"narrator","text":"This giant ship is leaning! Why doesn't it tip over?","pause":0.6},
+ {"who":"narrator","say":"The biggest ones have twenty decks, and most of that sits above the water. It looks impossible.","text":"The biggest ones have 20 decks, and most of that sits above the water. It looks impossible.","pause":0.7},
+ {"who":"narrator","text":"But the top is mostly open space and air.","pause":0.7},
+ {"who":"narrator","text":"The heavy things hide at the bottom: engines, fuel and water tanks.","pause":0.8},
+ {"who":"narrator","text":"When a wave tips it, the low side sinks deeper, and the water pushes it back up!","pause":0.8},
+ {"who":"sam","text":"My soup disagrees.","pause":0.5},
+ {"who":"narrator","text":"Would you sleep on the top deck in a storm?","pause":1.2}],
+ "sfx":[["creak",0,0.1],["whoosh",0,0.9],["pop",1,0.5],["thud",1,1.5],["pop",2,0.6],["pop",2,1.6],["thud",3,1.6],["thud",3,2.4],["thud",3,3.0],["creak",4,0.4],["whoosh",4,1.6],["ding",4,3.8],["thud",5,0.3],["pop",6,0.2],["pop",6,1.8]]}
