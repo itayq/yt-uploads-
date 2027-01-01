@@ -1,0 +1,10 @@
+{"title":"This plane tire is SMOKING. Why doesn't it explode?! 🛞 #airplane #aviation #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"This tire just started smoking! Why doesn't it explode?","pause":0.5},
+ {"who":"narrator","say":"A big jet lands at about one hundred fifty miles an hour, with wheels that aren't spinning.","text":"A big jet lands at about 150 miles an hour, with wheels that aren't spinning.","pause":0.5},
+ {"who":"narrator","text":"So for a moment, the rubber skids and smokes. Then it catches up.","pause":0.5},
+ {"who":"narrator","text":"The tire is super strong, with about six times a car tire's pressure.","pause":0.6},
+ {"who":"narrator","text":"And if it gets far too hot, small plugs in the wheel melt, and let the gas out safely!","pause":0.7},
+ {"who":"sam","text":"My bike needs that.","pause":0.4},
+ {"who":"narrator","text":"Do you clap when the plane lands?","pause":1.2}],
+ "sfx":[["creak",0,0.0],["whoosh",0,0.3],["thud",0,1.6],["whoosh",1,0.4],["pop",1,3.0],["thud",2,0.6],["creak",2,0.9],["ding",2,3.0],["pop",3,0.6],["pop",3,1.8],["creak",4,0.8],["pop",4,2.4],["whoosh",4,3.2],["ding",4,4.2],["thud",5,0.2],["pop",6,0.2],["pop",6,1.3]]}

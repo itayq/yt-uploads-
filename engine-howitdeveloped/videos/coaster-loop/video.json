@@ -1,0 +1,10 @@
+{"title":"You're UPSIDE DOWN on a roller coaster. Why don't you fall?! 🎢 #rollercoaster #physics #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"This train is upside down! Why doesn't everyone fall out?","pause":0.5},
+ {"who":"narrator","text":"First, the speed. Your body wants to fly straight on, but the track keeps curving.","pause":0.9},
+ {"who":"narrator","text":"So at the top, the seat pushes you, and you feel pressed in, not falling.","pause":0.9},
+ {"who":"narrator","text":"And the train can't drop off either. It has wheels on top of the rail, beside it, and under it!","pause":0.9},
+ {"who":"narrator","text":"Those hidden wheels underneath grab the track like a hand.","pause":0.9},
+ {"who":"sam","text":"My lunch has no wheels.","pause":0.5},
+ {"who":"narrator","text":"Front row or back row?","pause":1.2}],
+ "sfx":[["whoosh",0,0.0],["creak",0,0.5],["whoosh",1,0.8],["whoosh",1,2.4],["pop",1,3.2],["pop",2,0.9],["thud",2,2.4],["pop",3,2.6],["pop",3,3.6],["pop",3,4.4],["whoosh",4,0.4],["thud",4,2.0],["ding",4,2.4],["thud",5,0.3],["pop",6,0.2],["pop",6,1.0]]}
