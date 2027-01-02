@@ -1,0 +1,10 @@
+{"title":"The plane almost LANDED... then shot back UP. Why?! 😱 #airplane #aviation #howitworks","speed":0.87,
+ "lines":[
+ {"who":"narrator","text":"You're about to land. Suddenly, the plane shoots back up!","pause":0.5},
+ {"who":"narrator","text":"Engines roar. The ground drops away. Did something go wrong?","pause":0.7},
+ {"who":"narrator","text":"Usually, no. Maybe another plane is still on the runway. Or the wind suddenly changed.","pause":0.7},
+ {"who":"narrator","text":"So the pilots push the engines to high power, climb, and pull the wheels back in.","pause":0.7},
+ {"who":"narrator","text":"It's called a go-around. They fly around, line up, and try again. Quitting the landing is the safe choice!","pause":0.7},
+ {"who":"sam","text":"Pilots get a redo?","pause":0.5},
+ {"who":"narrator","text":"Would you scream, or stay calm?","pause":1.2}],
+ "sfx":[["whoosh",0,0.0],["whoosh",0,1.6],["thud",1,0.1],["creak",1,1.3],["pop",1,2.4],["pop",2,0.4],["pop",2,1.3],["whoosh",2,3.6],["whoosh",3,0.9],["pop",3,2.2],["thud",3,3.6],["ding",4,0.3],["whoosh",4,1.6],["pop",4,3.0],["ding",4,5.0],["pop",5,0.2],["pop",6,0.2],["pop",6,1.2]]}
